@@ -9,6 +9,7 @@ import streamlit as st
 import tensorflow as tf
 from gtts import gTTS
 from auth import require_login
+from spray import spray_advice
 from lime import lime_image
 from PIL import Image, ImageOps
 from skimage.segmentation import mark_boundaries
@@ -133,12 +134,15 @@ with check:
             if info:
                 st.write(f"**{symptoms}:** {info[code][0]}")
                 st.write(f"**{care}:** {info[code][1]}")
+                st.info(spray_advice(classes[best], code))
                 st.caption(note)
             else:
                 st.write(healthy)
 
         if probs[best] >= 0.6:
             words = f"{symptoms}: {info[code][0]}. {care}: {info[code][1]}. {note}" if info else healthy
+            if info:
+                words = f"{words}. {spray_advice(classes[best], code)}"
             if st.button({"mr": "ऐका", "hi": "सुनें", "en": "Listen"}[code]):
                 try:
                     sound = io.BytesIO()
