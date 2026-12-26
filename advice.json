@@ -1,0 +1,366 @@
+{
+ "Apple___Apple_scab": {
+  "mr": [
+   "पानांवर हिरवट-काळे मखमली डाग",
+   "गळलेली पानं गोळा करून नष्ट करा; झाडात हवा खेळती ठेवा"
+  ],
+  "hi": [
+   "पत्तियों पर जैतूनी-काले मखमली धब्बे",
+   "गिरी पत्तियाँ हटाएँ; पेड़ में हवा आने दें"
+  ],
+  "en": [
+   "Olive-black velvety spots on leaves",
+   "Remove fallen leaves; keep the tree airy"
+  ]
+ },
+ "Apple___Black_rot": {
+  "mr": [
+   "जांभळ्या कडेचे तपकिरी गोल डाग",
+   "वाळलेल्या फांद्या आणि सडलेली फळं काढून टाका"
+  ],
+  "hi": [
+   "बैंगनी किनारे वाले भूरे गोल धब्बे",
+   "सूखी टहनियाँ और सड़े फल हटाएँ"
+  ],
+  "en": [
+   "Brown round spots with purple edges",
+   "Remove dead branches and rotten fruit"
+  ]
+ },
+ "Apple___Cedar_apple_rust": {
+  "mr": [
+   "पिवळे-नारिंगी डाग",
+   "जवळील juniper/cedar झाडांवरील गाठी काढा; प्रतिकारक जात लावा"
+  ],
+  "hi": [
+   "पीले-नारंगी धब्बे",
+   "पास के जुनिपर पेड़ों की गांठें हटाएँ; प्रतिरोधी किस्म लगाएँ"
+  ],
+  "en": [
+   "Yellow-orange spots",
+   "Remove galls on nearby junipers; plant resistant varieties"
+  ]
+ },
+ "Cherry_(including_sour)___Powdery_mildew": {
+  "mr": [
+   "पांढरी भुकटीसारखी बुरशी",
+   "दाटी कमी करा; बाधित भाग काढा"
+  ],
+  "hi": [
+   "सफेद चूर्ण जैसी फफूंद",
+   "घनापन कम करें; प्रभावित भाग हटाएँ"
+  ],
+  "en": [
+   "White powdery fungus",
+   "Reduce crowding; remove affected parts"
+  ]
+ },
+ "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+  "mr": [
+   "लांबट करडे चौकोनी डाग",
+   "पीक फेरपालट करा; मागील पिकाचे अवशेष नष्ट करा"
+  ],
+  "hi": [
+   "लंबे धूसर आयताकार धब्बे",
+   "फसल चक्र अपनाएँ; पुराने अवशेष नष्ट करें"
+  ],
+  "en": [
+   "Long grey rectangular spots",
+   "Rotate crops; destroy old crop residue"
+  ]
+ },
+ "Corn_(maize)___Common_rust_": {
+  "mr": [
+   "तांबूस-तपकिरी उंचवटलेले ठिपके",
+   "प्रतिकारक वाण वापरा; नियमित पाहणी करा"
+  ],
+  "hi": [
+   "लाल-भूरे उभरे दाने",
+   "प्रतिरोधी किस्म लगाएँ; नियमित निरीक्षण करें"
+  ],
+  "en": [
+   "Raised reddish-brown pustules",
+   "Use resistant varieties; inspect regularly"
+  ]
+ },
+ "Corn_(maize)___Northern_Leaf_Blight": {
+  "mr": [
+   "लांब, होडीच्या आकाराचे करडे डाग",
+   "फेरपालट करा; प्रतिकारक वाण वापरा"
+  ],
+  "hi": [
+   "लंबे, नाव जैसे धूसर धब्बे",
+   "फसल चक्र अपनाएँ; प्रतिरोधी किस्म लगाएँ"
+  ],
+  "en": [
+   "Long cigar-shaped grey spots",
+   "Rotate crops; use resistant varieties"
+  ]
+ },
+ "Grape___Black_rot": {
+  "mr": [
+   "काळ्या कडेचे तपकिरी डाग",
+   "बाधित घड आणि पानं काढा; वेलीची छाटणी करा"
+  ],
+  "hi": [
+   "गहरे किनारे वाले भूरे धब्बे",
+   "प्रभावित गुच्छे और पत्तियाँ हटाएँ; छंटाई करें"
+  ],
+  "en": [
+   "Brown spots with dark borders",
+   "Remove affected bunches and leaves; prune vines"
+  ]
+ },
+ "Grape___Esca_(Black_Measles)": {
+  "mr": [
+   "शिरांमधील भाग पिवळा किंवा लाल होऊन वाळतो",
+   "बाधित खोड-फांद्या काढा; छाटणीची हत्यारं निर्जंतुक करा"
+  ],
+  "hi": [
+   "नसों के बीच का भाग पीला या लाल होकर सूखता है",
+   "प्रभावित लकड़ी हटाएँ; औज़ार कीटाणुरहित करें"
+  ],
+  "en": [
+   "Areas between veins turn yellow or red and dry",
+   "Remove affected wood; disinfect pruning tools"
+  ]
+ },
+ "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+  "mr": [
+   "गडद तपकिरी अनियमित डाग",
+   "गळलेली पानं नष्ट करा; पानं ओली राहू देऊ नका"
+  ],
+  "hi": [
+   "अनियमित गहरे भूरे धब्बे",
+   "गिरी पत्तियाँ नष्ट करें; पत्तियाँ सूखी रखें"
+  ],
+  "en": [
+   "Irregular dark brown spots",
+   "Destroy fallen leaves; keep foliage dry"
+  ]
+ },
+ "Orange___Haunglongbing_(Citrus_greening)": {
+  "mr": [
+   "पानं असमान पिवळी पडतात",
+   "यावर पूर्ण इलाज नाही; बाधित झाडाबाबत तज्ज्ञांना कळवा आणि psylla कीड नियंत्रित करा"
+  ],
+  "hi": [
+   "पत्तियाँ असमान रूप से पीली पड़ती हैं",
+   "पूरा इलाज नहीं है; विशेषज्ञ को बताएँ और सिल्ला कीट रोकें"
+  ],
+  "en": [
+   "Uneven yellowing of leaves",
+   "No full cure; inform an expert and control psyllid insects"
+  ]
+ },
+ "Peach___Bacterial_spot": {
+  "mr": [
+   "लहान काळपट डाग आणि पडणारी छिद्रं",
+   "निरोगी रोपं वापरा; वरून पाणी देणं टाळा"
+  ],
+  "hi": [
+   "छोटे काले धब्बे और छेद",
+   "स्वस्थ पौधे लगाएँ; ऊपर से पानी न दें"
+  ],
+  "en": [
+   "Small dark spots and shot holes",
+   "Use healthy saplings; avoid overhead watering"
+  ]
+ },
+ "Pepper,_bell___Bacterial_spot": {
+  "mr": [
+   "पाणथळ काळपट डाग",
+   "प्रमाणित बियाणं वापरा; ओल्या पिकात काम टाळा"
+  ],
+  "hi": [
+   "पानी भरे जैसे गहरे धब्बे",
+   "प्रमाणित बीज लें; गीली फसल में काम न करें"
+  ],
+  "en": [
+   "Water-soaked dark spots",
+   "Use certified seed; avoid working in wet crops"
+  ]
+ },
+ "Potato___Early_blight": {
+  "mr": [
+   "वर्तुळाकार कड्या असलेले तपकिरी डाग",
+   "फेरपालट करा; बाधित पानं काढा"
+  ],
+  "hi": [
+   "छल्लेदार भूरे धब्बे",
+   "फसल चक्र अपनाएँ; प्रभावित पत्तियाँ हटाएँ"
+  ],
+  "en": [
+   "Brown spots with concentric rings",
+   "Rotate crops; remove affected leaves"
+  ]
+ },
+ "Potato___Late_blight": {
+  "mr": [
+   "मोठे पाणथळ काळपट डाग",
+   "लगेच उपाय करा; बाधित झाडं नष्ट करा आणि पाण्याचा निचरा ठेवा"
+  ],
+  "hi": [
+   "बड़े पानी भरे जैसे काले धब्बे",
+   "तुरंत उपाय करें; प्रभावित पौधे नष्ट करें और जल निकासी रखें"
+  ],
+  "en": [
+   "Large water-soaked dark patches",
+   "Act quickly; destroy affected plants and ensure drainage"
+  ]
+ },
+ "Squash___Powdery_mildew": {
+  "mr": [
+   "पानांवर पांढरी भुकटी",
+   "अंतर ठेवून लागवड करा; बाधित पानं काढा"
+  ],
+  "hi": [
+   "पत्तियों पर सफेद चूर्ण",
+   "दूरी पर रोपाई करें; प्रभावित पत्तियाँ हटाएँ"
+  ],
+  "en": [
+   "White powder on leaves",
+   "Space plants well; remove affected leaves"
+  ]
+ },
+ "Strawberry___Leaf_scorch": {
+  "mr": [
+   "जांभळट डाग आणि करपलेल्या कडा",
+   "जुनी पानं काढा; पानांवर पाणी टाळा"
+  ],
+  "hi": [
+   "बैंगनी धब्बे और झुलसे किनारे",
+   "पुरानी पत्तियाँ हटाएँ; पत्तियाँ गीली न करें"
+  ],
+  "en": [
+   "Purplish spots and scorched edges",
+   "Remove old leaves; avoid wetting foliage"
+  ]
+ },
+ "Tomato___Bacterial_spot": {
+  "mr": [
+   "लहान काळे डाग, भोवती पिवळेपणा",
+   "प्रमाणित बियाणं; वरून पाणी टाळा"
+  ],
+  "hi": [
+   "पीले घेरे वाले छोटे काले धब्बे",
+   "प्रमाणित बीज लें; ऊपर से पानी न दें"
+  ],
+  "en": [
+   "Small black spots with yellow halos",
+   "Use certified seed; avoid overhead watering"
+  ]
+ },
+ "Tomato___Early_blight": {
+  "mr": [
+   "खालच्या पानांवर कड्यांचे डाग",
+   "खालची बाधित पानं काढा; आच्छादन (mulch) वापरा"
+  ],
+  "hi": [
+   "निचली पत्तियों पर छल्लेदार धब्बे",
+   "निचली प्रभावित पत्तियाँ हटाएँ; पलवार बिछाएँ"
+  ],
+  "en": [
+   "Ringed spots on lower leaves",
+   "Remove affected lower leaves; use mulch"
+  ]
+ },
+ "Tomato___Late_blight": {
+  "mr": [
+   "पाणथळ तपकिरी मोठे डाग",
+   "लगेच उपाय करा; बाधित झाडं काढा आणि ओलावा कमी ठेवा"
+  ],
+  "hi": [
+   "पानी भरे जैसे बड़े भूरे धब्बे",
+   "तुरंत उपाय करें; प्रभावित पौधे हटाएँ और नमी कम रखें"
+  ],
+  "en": [
+   "Large water-soaked brown patches",
+   "Act quickly; remove affected plants and reduce moisture"
+  ]
+ },
+ "Tomato___Leaf_Mold": {
+  "mr": [
+   "वर पिवळे डाग, खाली बुरशीची लव",
+   "हवा खेळती ठेवा; आर्द्रता कमी करा"
+  ],
+  "hi": [
+   "ऊपर पीले धब्बे, नीचे फफूंद",
+   "हवा का संचार बढ़ाएँ; नमी कम करें"
+  ],
+  "en": [
+   "Yellow spots above, mould below",
+   "Improve airflow; reduce humidity"
+  ]
+ },
+ "Tomato___Septoria_leaf_spot": {
+  "mr": [
+   "करड्या मध्याचे अनेक लहान डाग",
+   "बाधित पानं काढा; फेरपालट करा"
+  ],
+  "hi": [
+   "धूसर केंद्र वाले कई छोटे धब्बे",
+   "प्रभावित पत्तियाँ हटाएँ; फसल चक्र अपनाएँ"
+  ],
+  "en": [
+   "Many small spots with grey centres",
+   "Remove affected leaves; rotate crops"
+  ]
+ },
+ "Tomato___Spider_mites Two-spotted_spider_mite": {
+  "mr": [
+   "बारीक पिवळे ठिपके आणि जाळी (ही कीड आहे)",
+   "पानाखाली तपासा; कीड नियंत्रणासाठी सल्ला घ्या"
+  ],
+  "hi": [
+   "बारीक पीले बिंदु और जाला (यह कीट है)",
+   "पत्ती के नीचे देखें; कीट नियंत्रण की सलाह लें"
+  ],
+  "en": [
+   "Fine yellow dots and webbing (a pest)",
+   "Check under leaves; get pest control advice"
+  ]
+ },
+ "Tomato___Target_Spot": {
+  "mr": [
+   "लक्ष्यासारखे गोल डाग",
+   "दाटी कमी करा; बाधित अवशेष नष्ट करा"
+  ],
+  "hi": [
+   "निशाने जैसे गोल धब्बे",
+   "घनापन कम करें; प्रभावित अवशेष नष्ट करें"
+  ],
+  "en": [
+   "Target-like round spots",
+   "Reduce crowding; destroy affected debris"
+  ]
+ },
+ "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+  "mr": [
+   "पानं पिवळी पडून वर वळतात",
+   "पांढरी माशी नियंत्रित करा; बाधित रोपं उपटा"
+  ],
+  "hi": [
+   "पत्तियाँ पीली होकर ऊपर मुड़ती हैं",
+   "सफेद मक्खी रोकें; प्रभावित पौधे उखाड़ें"
+  ],
+  "en": [
+   "Leaves turn yellow and curl upward",
+   "Control whitefly; uproot affected plants"
+  ]
+ },
+ "Tomato___Tomato_mosaic_virus": {
+  "mr": [
+   "हिरव्या-पिवळ्या रंगाची नक्षी",
+   "बाधित रोपं काढा; हात आणि हत्यारं स्वच्छ ठेवा"
+  ],
+  "hi": [
+   "हरे-पीले रंग की चितकबरी आकृति",
+   "प्रभावित पौधे हटाएँ; हाथ और औज़ार साफ रखें"
+  ],
+  "en": [
+   "Green-yellow mosaic pattern",
+   "Remove affected plants; keep hands and tools clean"
+  ]
+ }
+}

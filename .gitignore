@@ -1,0 +1,5 @@
+__pycache__/
+users.db
+*_backup.py
+.streamlit/secrets.toml
+*.zip

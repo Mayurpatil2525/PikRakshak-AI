@@ -1,0 +1,9 @@
+tensorflow==2.22.0
+streamlit
+lime
+scikit-learn
+scikit-image
+matplotlib
+pillow
+opencv-python
+gTTS
